@@ -1,0 +1,16 @@
+# === Development tools ===
+autopep8>=2.0.0       # For automatic code formatting
+flake8>=6.0.0         # Code style and linting checks
+black>=23.1.0         # Opinionated code formatter
+isort>=5.12.0         # Sorts imports automatically
+
+# === Testing ===
+pytest>=7.2.0         # General Python testing framework
+pytest-cov>=4.0.0     # Test coverage reporter
+
+# === Debugging ===
+debugpy>=1.6.6        # VSCode / remote debugging support
+
+# === Packaging / Build helpers ===
+wheel>=0.40.0
+setuptools>=67.0.0

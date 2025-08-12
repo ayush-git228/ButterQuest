@@ -1,0 +1,14 @@
+# --- Core ---
+ttkbootstrap>=1.10.1
+python-vlc>=3.0.18121
+Pillow>=9.2.0
+
+# --- PDF handling ---
+PyMuPDF>=1.21.1
+
+# --- General utilities ---
+requests>=2.28.0
+
+# If you use SQLite via Python's built-in sqlite3, no need to install separately
+# But if using SQLAlchemy or another ORM, uncomment the next line:
+# SQLAlchemy>=2.0.0
